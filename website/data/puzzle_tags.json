@@ -1,0 +1,296 @@
+{
+  "1": {
+    "type": [
+      "Suchrätsel",
+      "Schatzsuche"
+    ],
+    "place": [
+      "Wohnhaus"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Tiere",
+      "Kunst",
+      "Geheimbotschaften"
+    ],
+    "characters": [
+      "Victor Hugenay",
+      "Morton"
+    ],
+    "object": "Papageien",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-super-papagei",
+      "https://diedreifragezeichen.fandom.com/wiki/Der_Super-Papagei",
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie%3AAiga_Rasch"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ]
+  },
+  "2": {
+    "type": [
+      "Schatzsuche",
+      "Suchrätsel"
+    ],
+    "place": [
+      "See",
+      "Insel",
+      "Verlassene Siedlung"
+    ],
+    "theme": [
+      "Geschichte",
+      "Seefahrt",
+      "Geheimbotschaften"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Patrick"
+    ],
+    "object": "Brief und Seemannsaufzeichnungen",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-phantomsee",
+      "https://diedreifragezeichen.fandom.com/wiki/Der_Phantomsee",
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie%3AAiga_Rasch"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ]
+  },
+  "3": {
+    "type": [
+      "Spukrätsel",
+      "Suchrätsel"
+    ],
+    "place": [
+      "Wohnhaus"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Kunst",
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Spuk"
+    ],
+    "object": "Gläserne Hundefigur",
+    "sources": [
+      "https://www.dreifragezeichen.de/header-und-footer/news/die-horbucher-des-sprecher-spezials-sind-da",
+      "https://diedreifragezeichen.fandom.com/wiki/Der_Karpatenhund",
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie%3AAiga_Rasch"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ]
+  },
+  "4": {
+    "type": [
+      "Suchrätsel"
+    ],
+    "place": [
+      "Zirkus",
+      "Jahrmarkt"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Zirkus"
+    ],
+    "characters": [
+      "Kommissar Reynolds"
+    ],
+    "object": "Stoffkatze",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-schwarze-katze"
+    ]
+  },
+  "5": {
+    "type": [
+      "Suchrätsel",
+      "Schatzsuche"
+    ],
+    "theme": [
+      "Erbschaft",
+      "Geheimbotschaften"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Patrick"
+    ],
+    "object": "Gipsköpfe",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-fluch-des-rubins"
+    ]
+  },
+  "6": {
+    "type": [
+      "Spukrätsel",
+      "Suchrätsel"
+    ],
+    "place": [
+      "Versteigerung"
+    ],
+    "crime": [
+      "Raub"
+    ],
+    "theme": [
+      "Zauberei",
+      "Übernatürliches",
+      "Geheimbotschaften"
+    ],
+    "mystery": [
+      "Sprechender Gegenstand"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Patrick",
+      "Kommissar Reynolds"
+    ],
+    "object": "Koffer und Totenkopf",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-sprechende-totenkopf"
+    ]
+  },
+  "7": {
+    "type": [
+      "Suchrätsel",
+      "Spukrätsel"
+    ],
+    "place": [
+      "Küste",
+      "Höhle"
+    ],
+    "theme": [
+      "Tiere",
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Monster"
+    ],
+    "object": "Drache",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-unheimliche-drache"
+    ]
+  },
+  "8": {
+    "type": [
+      "Spukrätsel"
+    ],
+    "place": [
+      "Wohnhaus"
+    ],
+    "crime": [
+      "Entführung"
+    ],
+    "theme": [
+      "Schmuck",
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Geister"
+    ],
+    "characters": [
+      "Patrick",
+      "Kommissar Reynolds"
+    ],
+    "object": "Perlenkette",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-grune-geist"
+    ]
+  },
+  "9": {
+    "type": [
+      "Suchrätsel"
+    ],
+    "theme": [
+      "Kunst",
+      "Erbschaft"
+    ],
+    "characters": [
+      "Skinny Norris",
+      "Tante Mathilda",
+      "Onkel Titus",
+      "Kommissar Reynolds"
+    ],
+    "object": "Ölgemälde",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-ratselhaften-bilder"
+    ]
+  },
+  "10": {
+    "type": [
+      "Spukrätsel"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Archäologie",
+      "Übernatürliches",
+      "Tiere"
+    ],
+    "mystery": [
+      "Fluch",
+      "Sprechender Gegenstand"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Patrick"
+    ],
+    "object": "Mumie",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-flusternde-mumie"
+    ]
+  },
+  "11": {
+    "type": [
+      "Spukrätsel"
+    ],
+    "place": [
+      "Schloss"
+    ],
+    "theme": [
+      "Übernatürliches",
+      "Film"
+    ],
+    "mystery": [
+      "Spuk"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Skinny Norris",
+      "Morton"
+    ],
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-das-gespensterschloss",
+      "https://www.dreifragezeichen.de/header-und-footer/news/die-horbucher-des-sprecher-spezials-sind-da"
+    ]
+  },
+  "12": {
+    "type": [
+      "Suchrätsel"
+    ],
+    "place": [
+      "Schrottplatz"
+    ],
+    "crime": [
+      "Raub"
+    ],
+    "theme": [
+      "Kunst",
+      "Technik"
+    ],
+    "characters": [
+      "Victor Hugenay",
+      "Kommissar Reynolds"
+    ],
+    "object": "Wecker",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-seltsame-wecker-2"
+    ]
+  }
+}
