@@ -1,0 +1,2 @@
+PHASE 15 – Integrierter Ausgangsbestand
+Nur den Inhalt von website/ in das vorhandene GitHub-Repository laden. Alternativ nur website/js/app.js im bestehenden Ordner js ersetzen. Neue Browser starten automatisch mit dem Bestand. Bestehende lokale Sammlungen bleiben erhalten. Privatordner nicht hochladen.
